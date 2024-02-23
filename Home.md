@@ -11,3 +11,11 @@ protoc \
   --go-grpc_opt=require_unimplemented_servers=false \
   proto/miner.proto
 ```
+### Core
+```bash
+go build -o mine
+```
+### Plugin
+```bash
+go build -o mine-plugin ./plugin
+```
